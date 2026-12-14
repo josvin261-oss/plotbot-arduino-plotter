@@ -1,0 +1,31 @@
+Part,Quantity,Notes,Total USD,Link,Have it
+NEMA 17 stepper motor,2,31 mm mounting hole spacing,11.49,https://robocraze.com/products/17hs4401s-nema-17-stepper-motor,No
+GT2 drive pulley,2,20 teeth and 5 mm bore,1.20,https://robosap.in/product/gt2-20-teeth-timing-pulley-5mm-mm-bore-for-3d-printer-cnc-6mm-belt-width/,No
+GT2 belt,1,6 mm wide. Cut to length after routing,1.83,https://novo3d.in/gt2-timing-belt/,No
+GT2 idler,3,Check the shaft sizes before ordering,2.59,https://mechblock.in/p/gt2-dual-bearing-idler-timing-pulley-belt-width-6mm/,No
+8 mm smooth rod,2,X axis. The layout uses two 340 mm lengths,4.51,https://novo3d.in/8mm-smooth-rod/?attribute_length=400mm,No
+LM8LUU bearing,2,For the bearing sled,2.34,https://novo3d.in/lm8luu-linear-ball-bearing/,No
+LM8UU bearing,1,For the short guide,0.47,https://novo3d.in/lm8uu-linear-bearing/,No
+MGN12 linear rail,1,Select 30 cm for the moving axis.,9.35,https://novo3d.in/mgn12h-linear-rail/?attribute_size=30cm,No
+MGN12H carriage block,1,Select MGN12H for the 300 mm rail.,5.80,https://novo3d.in/linear-guide-rail/?attribute_type=MGN12H,No
+SG90 positional servo,1,Pen lift,1.96,https://robocraze.com/products/sg90-micro-servo-motor,No
+Arduino Uno,1,Already have it. Uses a USB data cable.,0.00,,Yes
+CNC Shield V3,1,Already have it. Uses the X and Y sockets.,0.00,,Yes
+TMC2208 driver,2,One per motor,5.38,https://zbotic.in/product/tmc2208-stepper-motor-driver-module/,No
+Limit switch,2,Normally open,0.45,https://evelta.com/medium-micro-switch-spdt-roller-lever-green-off-on-3pin/,No
+12 V adapter,1,Motor supply,4.61,https://robocraze.com/products/kento-g-12v-power-adapter-5a-60w-with-5-5mm-dc-plug-standard-ac-to-dc-power-supply,No
+5 V buck converter,1,Servo and fan,1.47,https://robocraze.com/products/lm2596-dc-dc-buck-module,No
+5 V fan,1,Optional 30 mm fan,1.00,https://store.electrobot.co.in/product/pifan3010,No
+Pen,1,10 mm barrel in the current clip,0.32,https://sakuracraypas.com/products/462/,No
+M3 machine screws,1,Small set. Choose lengths to suit the mounts.,1.45,https://onlyscrews.in/collections/button-head-m3,No
+M3 washers,1,Small pack for the M3 mounting screws.,0.16,https://onlyscrews.in/products/m3-washer-ss304,No
+Plywood or MDF,1,Base,3.23,https://www.greenpanel.com/Products/MDF-%26-HDF/Interior-MDF-%28REG-Grade%29.aspx,No
+Printed parts,11,Already have them. One of each STL plus a second finger knob.,0.00,,Yes
+22 AWG hookup wire,1,Red and black wire for power and ground.,0.61,https://www.electronicscomp.com/22awg-ul1007-pvc-electronic-wire-1m-black-1m-red,No
+USB A-to-B data cable,1,Connects the Uno to the computer.,0.42,https://robocraze.com/products/usb-a-b-cable-2-0-cm,No
+DC barrel jack adapter,1,Female 5.5 × 2.1 mm adapter for the 12 V supply.,0.12,https://makerbazar.in/products/5-5x2-1mm-dc-power-jack-screw-terminal-male-female,No
+2.54 mm female header strip,1,For removable wiring connections.,0.06,https://rees52.com/products/40-pin-female-header-connector-2-54mm-pcb-mounting-rees52-india,No
+Wood screws,1,Small pack for mounting on the wooden base.,0.50,https://anwarfasteners.in/products/screws/wood-screws,No
+Cable ties,1,Small pack to keep the wiring clear of the axes.,0.57,https://geekobot.in/in/products/nylon-cable-ties-pack-of-100,No
+Heat-shrink tubing,1,A short length for insulating wire joints.,0.12,https://makerbazar.in/products/heat-shrink,No
+Total,,Estimated purchase cost before shipping and rod cutting.,62.01,,
